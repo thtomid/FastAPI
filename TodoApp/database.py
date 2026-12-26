@@ -18,6 +18,7 @@ SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://root:1372Omid2731@localhost:3306/Todo
 
 engine = create_engine(SQLALCHEMY_DATABASE_URI)
 
+# ------------------------------------
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
 Base = declarative_base()
