@@ -44,7 +44,7 @@ class Student(object):
 
 @pytest.fixture
 def default_employee():
-    employee = Student('John', 'Joe', 'Computer Science', 3)
+    return Student('John', 'Joe', 'Computer Science', 3)
 
 
 def test_person_initialization(default_employee):
@@ -53,7 +53,7 @@ def test_person_initialization(default_employee):
     # assert p.last_name == 'Joe', 'Last name should be Joe'
     # assert p.major == 'Computer Science'
     # assert p.year == 3
-    assert default_employee.first_name == 'John'
-    assert default_employee.last_name == 'Joe'
+    assert default_employee.first_name == 'John', 'First name should be John'
+    assert default_employee.last_name == 'Joe', 'Last name should be Joe'
     assert default_employee.major == 'Computer Science'
     assert default_employee.years == 3
